@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bilibili Video Summary"
+  short_description: "Download, transcribe, and summarize Bilibili videos"
+  default_prompt: "Use $bilibili-video-summary to download a Bilibili video, transcribe it locally with SenseVoiceSmall, and summarize it into Chinese notes."

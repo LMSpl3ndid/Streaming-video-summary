@@ -1,0 +1,29 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.idea/
+.vscode/
+
+# Python cache and envs
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local outputs and logs
+outputs/
+*.log
+
+# Secrets and local auth
+.env
+.env.*
+cookies.txt
+cookies*.txt
+*.cookies.txt
+*.session
+*.secrets.*
